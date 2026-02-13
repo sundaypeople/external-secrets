@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Secret
+metadata:
+  name: sacloud-secret
+  labels:
+    type: sacloud
+type: Opaque
+stringData:
+  key_id: '851fd082-e6d2-4606-ab42-dea830c9abfe'
+  key_secret: 'j7Zni0J6UjQme4wATAluuGIEQfHQENKQzupazqeCjku7PtKuGb0wIdiyF5BFFJcL'

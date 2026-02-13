@@ -206,6 +206,10 @@ type SecretStoreProvider struct {
 	// CloudruSM configures this store to sync secrets using the Cloud.ru Secret Manager provider
 	// +optional
 	CloudruSM *CloudruSMProvider `json:"cloudrusm,omitempty"`
+
+	// Sacloud configures this store to sync secrets using Sakura Cloud Secret Manger provider.
+	// +optional
+	Sacloud *SacloudProvider `json:"sacloud,omitempty"`
 }
 
 // CAProviderType defines the type of provider to use for CA certificates.

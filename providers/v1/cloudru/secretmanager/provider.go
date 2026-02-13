@@ -55,6 +55,7 @@ var _ esv1.SecretsClient = &Client{}
 
 // Provider is a secrets provider for Cloud.ru Secret Manager.
 type Provider struct {
+	//これは下のクライアントがmap型だからあるだけ
 	mu sync.Mutex
 
 	// clients is a map of Cloud.ru Secret Manager clients.

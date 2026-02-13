@@ -227,6 +227,10 @@ type SecretStoreProvider struct {
 	// Barbican configures this store to sync secrets using the OpenStack Barbican provider
 	// +optional
 	Barbican *BarbicanProvider `json:"barbican,omitempty"`
+
+	// Sacloud configures this store to sync secrets using Sakura Cloud Secret Manger provider.
+	// +optional
+	Sacloud *SacloudProvider `json:"sacloud,omitempty"`
 }
 
 // CAProviderType defines the type of provider for certificate authority.

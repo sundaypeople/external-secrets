@@ -185,7 +185,6 @@ func (g *Provider) ValidateStore(store esv1.GenericStore) (admission.Warnings, e
 	if accessToken.Name == "" {
 		return nil, errors.New("accessToken.name cannot be empty")
 	}
-
 	return nil, nil
 }
 
